@@ -4,8 +4,11 @@
 
 SuperSafe makes a humanoid whole-body motion tracker safe with constrained reinforcement learning:
 the Unitree G1 keeps tracking a motion clip while it dodges a thrown ball or a stick sliding along the
-ground. It is built on [SuperMimic](https://github.com/HybridRobotics/supermimic) and
-[mjlab](https://github.com/HybridRobotics/mjlab_research).
+ground.
+
+This repository contains only SuperSafe. The motion tracking environment, world model and base
+learner come from [SuperMimic](https://github.com/HybridRobotics/supermimic), and the simulation from
+[mjlab](https://github.com/HybridRobotics/mjlab_research). Both are installed as dependencies.
 
 ## Setup
 
@@ -15,8 +18,8 @@ Install [uv](https://docs.astral.sh/uv/):
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-Clone and install. SuperMimic and mjlab are installed as unmodified dependencies, pinned to
-the commits the paper used:
+Clone and install. This also installs SuperMimic and mjlab, unmodified, at the commits pinned in
+`pyproject.toml`:
 
 ```bash
 git clone https://github.com/supersafe-humanoid/supersafe.git && cd supersafe

@@ -20,7 +20,7 @@ dependencies = [
 onnx = ["onnxruntime>=1.20"]  # parity check of the exported controllers
 
 [tool.uv.sources]
-# The commit the paper's runs used. Later SuperMimic versions changed the learner API.
+# Pinned: later SuperMimic versions changed the learner API.
 supermimic = { git = "https://github.com/HybridRobotics/supermimic", rev = "d4216375e0e02a56ccb8689c49e39ea08aae7651" }
 mjlab = { git = "https://github.com/HybridRobotics/mjlab_research", rev = "379c55e88b1dec73f93943e524a879b2ebbf45c5" }
 
