@@ -1,0 +1,10 @@
+SuperSafe
+Copyright 2026 The SuperSafe Authors
+
+This product extends SuperMimic (https://github.com/HybridRobotics/supermimic),
+Copyright 2026 The SuperMimic Authors, released under the Apache License 2.0.
+SuperMimic is an unmodified external dependency, pinned to commit d421637. Parts of
+src/supersafe/inner/ follow or adapt its learner, runner and representation code.
+
+SuperMimic contains code inspired by ControlVAE (BSD-3-Clause),
+robotic_world_model (Apache-2.0) and DreamerV3 (MIT).

@@ -1,0 +1,54 @@
+[build-system]
+requires = ["uv_build>=0.8.19,<0.9.0"]
+build-backend = "uv_build"
+
+[project]
+name = "supersafe"
+version = "0.1.0"
+description = "SuperSafe: safe humanoid whole-body control via constrained reinforcement learning."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "supermimic",
+    "mjlab",
+    "torch>=2.14,<2.16",  # torch 2.16 drops torch.jit.script, which mjlab uses
+    "ruff>=0.14.10",
+    "viser>=1.0.24",
+]
+
+[project.optional-dependencies]
+onnx = ["onnxruntime>=1.20"]  # parity check of the exported controllers
+
+[tool.uv.sources]
+# The commit the paper's runs used. Later SuperMimic versions changed the learner API.
+supermimic = { git = "https://github.com/HybridRobotics/supermimic", rev = "d4216375e0e02a56ccb8689c49e39ea08aae7651" }
+mjlab = { git = "https://github.com/HybridRobotics/mjlab_research", rev = "379c55e88b1dec73f93943e524a879b2ebbf45c5" }
+
+# SuperMimic's pyproject takes mjlab from a sibling directory; use the pin above.
+[[tool.uv.dependency-metadata]]
+name = "supermimic"
+version = "0.1.0"
+requires-dist = ["mjlab", "ruff>=0.14.10", "viser>=1.0.24"]
+
+[tool.ruff]
+src = ["src"]
+indent-width = 2
+exclude = []
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
+ignore = ["B011"]
+
+[tool.pyright]
+pythonVersion = "3.13"
+venvPath = "."
+venv = ".venv"
+include = ["src"]
+
+[dependency-groups]
+dev = [
+    "ipdb>=0.13.13",
+    "pre-commit>=4.2.0",
+    "pyright>=1.1.408",
+    "pytest>=9.0.2",
+]
