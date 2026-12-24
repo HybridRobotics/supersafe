@@ -22,7 +22,7 @@ Clone and install. This also installs SuperMimic and mjlab, unmodified, at the c
 `pyproject.toml`:
 
 ```bash
-git clone https://github.com/supersafe-humanoid/supersafe.git && cd supersafe
+git clone https://github.com/HybridRobotics/supersafe.git && cd supersafe
 uv sync --extra onnx
 ```
 
