@@ -1,6 +1,9 @@
 # SuperSafe
 
-[Project page](https://supersafe-humanoid.github.io/) | [Paper](https://arxiv.org/abs/2612.22962)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.22962-b31b1b.svg)](https://arxiv.org/abs/2612.22962)
+[![Project page](https://img.shields.io/badge/project-page-1f6feb.svg)](https://supersafe-humanoid.github.io/)
+[![Python](https://img.shields.io/badge/python-3.13-3776ab.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
 
 SuperSafe makes a humanoid whole-body motion tracker safe with constrained reinforcement learning:
 the Unitree G1 keeps tracking a motion clip while it dodges a thrown ball or a stick sliding along the
